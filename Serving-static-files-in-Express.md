@@ -9,6 +9,8 @@ The `root` argument specifies the root directory from which to serve static asse
 For example, use the following code to serve images, CSS files, and JavaScript files in a directory named `public`:
 ```
 app.use(express.static('public'))
+=====================================
+app.use('/', express.static('public'))
 ```
 Now, you can load the files that are in the `public` directory:
 ```
